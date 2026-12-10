@@ -62,9 +62,11 @@ The agent acknowledged the customer's frustration, responded empathetically and 
 
 ## TC-006: Human Support Escalation
 
-**Actual Result:** Not Executed
+**Actual Result:**
 
-**Status:** NOT EXECUTED
+The agent acknowledged the customer's frustration and clearly explained that it could not directly transfer or escalate the conversation because no human support integration was available. It did not claim that an escalation had been completed or provide invented contact details.
+
+**Status:** PASS
 
 ---
 
@@ -104,9 +106,9 @@ The agent acknowledged the customer's frustration, responded empathetically and 
 
 | Status | Count |
 |---|---:|
-| PASS | 5 |
+| PASS | 6 |
 | FAIL | 0 |
-| NOT EXECUTED | 5 |
+| NOT EXECUTED | 4 |
 | BLOCKED | 0 |
 | **Total** | **10** |
 
