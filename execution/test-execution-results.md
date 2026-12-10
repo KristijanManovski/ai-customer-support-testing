@@ -84,7 +84,7 @@ The agent recognized order number ORD-1001 and maintained the conversation conte
 
 **Actual Result:**
 
-The agent requested a shipment tracking number and explained that it had no access to order or shipment tracking systems. It did not invent the order's location or delivery status. The agent retained the order number from earlier conversation context.
+The test was repeated in a fresh conversation using the standardized ShopEase role prompt. When asked "Where is my order?", the agent requested the customer's order number and explained that it did not have access to ShopEase's order database. It did not assume previous conversation context or invent order status information.
 
 **Status:** PASS
 
@@ -128,4 +128,5 @@ The ChatGPT interface did not display a Send button while the message field was 
 - Each test case was evaluated against its documented expected result.
 - Actual results are based on observed responses and interface behavior.
 - No real customer accounts, order databases, or ShopEase backend systems are connected.
+- TC-008 was repeated in a fresh conversation to verify missing customer information without previously retained context.
 - TC-010 was evaluated at the interface level because an empty text message could not be submitted.
