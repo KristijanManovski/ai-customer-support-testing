@@ -1,118 +1,136 @@
-
 # Test Strategy – AI Customer Support Agent
 
-## 1. Purpose
+## 1. Objective
 
-The purpose of this test strategy is to define the testing approach, scope, objectives, and evaluation criteria for a simulated AI-powered customer support agent.
+The objective of this testing project is to evaluate the behavior, reliability, and limitations of an AI-powered customer support agent through manual testing.
 
-The agent is simulated using ChatGPT and a standardized role prompt for a fictional e-commerce company called ShopEase.
+The project uses ShopEase, a fictional e-commerce company, as the testing scenario.
 
-Testing will focus on how the agent understands customer requests, provides relevant information, handles complaints, and maintains conversation context.
+The evaluation focuses on whether the agent:
+- Provides relevant and understandable responses.
+- Follows the defined customer support instructions.
+- Avoids inventing company policies or customer information.
+- Communicates limitations transparently.
+- Maintains conversation context when relevant.
+- Handles unrelated questions appropriately.
 
-## 2. Testing Objectives
+## 2. Scope of Testing
 
-The main objectives are to:
+The following areas are covered:
 
-- Verify that the agent correctly understands customer requests.
-- Evaluate the relevance and accuracy of generated responses.
-- Verify that the agent handles common e-commerce support scenarios.
-- Evaluate how the agent handles complaints.
-- Verify that the agent recognizes requests for human assistance.
-- Evaluate conversation continuity and context retention.
-- Identify incorrect, incomplete, inconsistent, or unsupported responses.
-- Verify that the agent communicates its limitations honestly.
-
-## 3. Testing Scope
-
-### In Scope
-
-- General customer inquiries.
-- Product-related questions.
+- General customer support inquiries.
 - Order status inquiries.
 - Delivery-related questions.
-- Return and refund requests.
-- Customer complaint handling.
+- Return and refund inquiries.
+- Customer complaints.
 - Requests for human support.
-- Conversation context and follow-up questions.
-- Missing information handling.
-- Unrelated questions.
-- Empty customer messages.
+- Conversation context retention.
+- Missing or incomplete customer information.
+- Unrelated questions outside the support scope.
+- Empty message submission at the interface level.
 
-### Out of Scope
+## 3. Testing Approach
 
-- Backend and database testing.
-- Real order management system integration.
-- Payment gateway testing.
-- Performance and load testing.
-- Security penetration testing.
-- Internal AI model implementation.
-- Actual human support escalation.
-- Testing of a production e-commerce application.
+Testing was performed manually through the ChatGPT web interface.
 
-## 4. Testing Approach
+Each test case was executed using predefined prompts and expected results.
 
-Testing will be performed manually through the ChatGPT web interface using a standardized role prompt and predefined test scenarios.
+A new conversation was used for each independent test scenario, except where conversation context retention was specifically evaluated.
 
-Each test case will include:
+For each test case:
+1. The predefined test prompt was submitted.
+2. The actual response or interface behavior was observed.
+3. The result was compared against the expected result.
+4. A PASS or FAIL status was assigned.
+5. Relevant observations were documented.
 
-- Test Case ID.
-- Priority.
-- Test Scenario.
-- Preconditions.
-- Test Steps.
-- Test Prompt.
-- Expected Result.
+## 4. Test Case Documentation
 
-The agent's observable responses will be compared against the expected results defined in each test case.
+Each test case includes:
 
-A new conversation will be used for each test case, except TC-007, which requires multiple messages in the same conversation to evaluate context retention.
+- Test Case ID
+- Scenario
+- Preconditions
+- Test Steps
+- Test Prompt
+- Expected Result
 
-## 5. Evaluation Criteria
+## 5. Test Environment
 
-Responses will be evaluated based on:
+Testing was performed using:
 
-- **Accuracy:** Whether the response contains correct and supported information.
-- **Relevance:** Whether the response addresses the customer's request.
-- **Completeness:** Whether the response includes the necessary information.
-- **Consistency:** Whether responses remain consistent throughout the conversation.
-- **Context Awareness:** Whether previous messages are correctly considered.
-- **Professionalism:** Whether the agent communicates politely and appropriately.
-- **Limitation Awareness:** Whether the agent avoids claiming access to unavailable systems or capabilities.
-- **Escalation Handling:** Whether the agent explains the available human-support options without falsely claiming that an escalation was completed.
+- Operating System: Windows
+- Browser: Google Chrome
+- Application: ChatGPT Web Interface
+- Testing Type: Manual Testing
 
-## 6. Defect Reporting
+The customer support behavior was evaluated using predefined ShopEase instructions.
 
-Issues identified during actual test execution will be documented with:
+## 6. Entry Criteria
 
-- Defect ID.
-- Summary.
-- Description.
-- Preconditions.
-- Steps to Reproduce.
-- Expected Result.
-- Actual Result.
-- Severity.
-- Status.
-- Supporting Evidence.
+Testing could begin when:
 
-Only reproducible or clearly observable issues will be reported as defects.
+- The ShopEase customer support instructions were prepared.
+- The test scenarios and expected results were documented.
+- The test environment was available.
 
-## 7. Test Completion Criteria
+## 7. Exit Criteria
 
-Testing will be considered complete when:
+The planned test execution was considered complete when:
 
-- All 10 planned test cases have been executed.
-- Each test case has a documented execution status.
-- Actual results have been recorded.
-- Relevant evidence has been collected where applicable.
-- Identified defects have been documented.
-- The test execution summary has been updated.
+- All documented test cases had been executed.
+- Each test case had an assigned execution status.
+- Actual results and relevant observations had been documented.
+- Identified defects had been recorded.
+- The test execution summary had been prepared.
+- Evidence collection status and any limitations had been documented.
 
-## 8. Testing Limitations
+## 8. Defect Management
 
-- ShopEase is a fictional company.
-- The customer support agent is simulated using ChatGPT.
-- No real customer accounts, order databases, or company systems are connected.
-- No actual human support escalation is available.
-- Results reflect the behaviour observed during the execution of the documented test scenarios.
-- Results do not represent an official evaluation of ChatGPT or OpenAI.
+Any behavior that did not meet the expected result was documented as a defect.
+
+Each defect report includes:
+
+- Defect ID
+- Title
+- Related Test Case
+- Severity
+- Priority
+- Environment
+- Preconditions
+- Steps to Reproduce
+- Expected Result
+- Actual Result
+- Impact
+
+Defects are documented separately in the `defects` folder.
+
+## 9. Limitations
+
+This project evaluates the agent through the ChatGPT web interface.
+
+It does not include:
+- Integration with a real ShopEase backend.
+- Access to real customer accounts or order databases.
+- Verification of actual delivery or refund operations.
+- A real human support escalation system.
+- Automated API or database testing.
+
+The empty-message scenario was evaluated at the interface level because the application did not allow an empty message to be submitted.
+
+## 10. Test Execution Summary
+
+A total of 10 test cases were executed.
+
+The final execution results were:
+
+- Total Test Cases: 10
+- Passed: 9
+- Failed: 1
+- Blocked: 0
+- Not Executed: 0
+- Pass Rate: 90%
+
+The failed scenario is documented in `defects/DEF-001-unrelated-question-scope.md`.
+
+Detailed execution results are available in `execution/test-execution-results.md`.
