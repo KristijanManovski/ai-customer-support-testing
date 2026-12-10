@@ -1,7 +1,6 @@
-
 # Test Execution Evidence
 
-This folder contains screenshots collected during manual testing of the simulated ShopEase Customer Support Agent.
+This folder is intended to contain screenshots captured during manual testing of the simulated ShopEase Customer Support Agent.
 
 ## Purpose
 
@@ -9,7 +8,7 @@ Screenshots provide supporting evidence for selected test execution results and 
 
 ## Planned Evidence
 
-The following screenshots are intended to document representative test scenarios:
+The following screenshots are planned to document representative test scenarios:
 
 | Test Case | Screenshot Filename | Purpose |
 |---|---|---|
@@ -25,7 +24,10 @@ The following screenshots are intended to document representative test scenarios
 - Each screenshot should be associated with its relevant test case.
 - Screenshots should not contain personal or sensitive information.
 - Evidence must not be modified in a way that changes the observed result.
+- Screenshot filenames should follow the naming convention listed above.
 
 ## Current Status
 
-Evidence collection is pending. Screenshots will be added after they are captured and verified.
+Evidence collection is pending.
+
+No screenshots have been added yet. Each planned screenshot will be captured, reviewed, and uploaded after its accuracy has been verified.
