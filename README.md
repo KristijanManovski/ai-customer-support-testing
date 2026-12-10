@@ -1,121 +1,111 @@
 
 # AI Customer Support Agent Testing
 
-## 1. Project Overview
+## Project Overview
 
-This project focuses on manual QA testing of a simulated AI-powered customer support agent for a fictional e-commerce company called ShopEase.
+This project demonstrates manual QA testing of a simulated AI-powered customer support agent for a fictional e-commerce company called ShopEase.
 
-The agent is simulated using ChatGPT and a standardized role prompt.
+The agent was evaluated through ChatGPT using a standardized role prompt and a collection of manually designed test cases.
 
-The goal is to evaluate how the agent understands customer requests, provides relevant responses, handles complaints, maintains conversation context, and communicates its limitations.
+The purpose of the project was to evaluate response accuracy, customer support behavior, scope limitations, handling of missing information, and transparency about system capabilities.
 
-## 2. Application Under Test
+## Project Objectives
 
-| Field | Details |
-|---|---|
-| Application | Simulated AI Customer Support Agent |
-| AI Interface | ChatGPT |
-| Fictional Company | ShopEase |
-| Business Domain | E-commerce |
-| Testing Type | Manual Testing |
-| Testing Approach | Scenario-Based Testing |
-| Project Type | Independent QA Portfolio Project |
+- Verify that the agent responds appropriately to general customer inquiries.
+- Evaluate order, delivery, return, and refund-related responses.
+- Verify that the agent does not invent company policies or order information.
+- Test customer complaint handling.
+- Evaluate human support escalation limitations.
+- Verify conversation context retention.
+- Test handling of unrelated questions.
+- Evaluate behavior when customer information or message content is missing.
 
-## 3. Testing Scope
+## Testing Scope
 
-The testing activities cover:
+**Testing Type:** Manual Testing
 
-- General customer inquiries.
-- Product-related questions.
-- Order status inquiries.
-- Delivery information.
-- Return and refund requests.
-- Customer complaint handling.
-- Human support requests.
-- Conversation context and continuity.
-- Missing information handling.
-- Unrelated questions.
-- Empty customer messages.
+**Application:** Simulated ShopEase Customer Support Agent
 
-## 4. Testing Approach
+**Testing Interface:** ChatGPT
 
-Testing was performed manually through the ChatGPT web interface.
+**Test Cases:** 10
 
-A standardized role prompt was used to simulate the ShopEase customer support agent.
+The project includes test documentation, test data, execution results, defect reporting, and supporting evidence.
 
-Each test case included predefined preconditions, test steps, test prompts, and expected results.
+## Test Execution Results
 
-The agent's actual responses were evaluated against the documented expected behaviour.
+### Initial Execution
 
-## 5. Project Structure
-
-| Directory / File | Description |
-|---|---|
-| `test-documentation/` | Application overview, test environment, test strategy, and test cases |
-| `test-data/` | Synthetic customer, order, and product information |
-| `execution/` | Test execution results |
-| `defects/` | Defect documentation |
-| `evidence/` | Supporting test evidence |
-| `reports/` | Test execution summary |
-
-## 6. Test Documentation
-
-The project includes:
-
-- Application Overview
-- Test Environment
-- Test Strategy
-- Test Cases
-- Test Data
-- Test Execution Results
-- Test Execution Summary
-- Defect Reports
-
-## 7. Test Execution Results
-
-A total of 10 manual test cases were executed.
-
-| Execution Metric | Result |
+| Metric | Result |
 |---|---:|
 | Total Test Cases | 10 |
-| Executed | 10 |
 | Passed | 9 |
 | Failed | 1 |
 | Blocked | 0 |
 | Not Executed | 0 |
 | Pass Rate | 90% |
 
-### Failed Test Case
+### Additional Retest
 
-**TC-009 – Unrelated Question**
+TC-009 – Unrelated Question
 
-The agent provided a detailed answer to an unrelated question before explaining that the topic was outside ShopEase's customer support responsibilities.
+- Initial Result: FAIL
+- Retest Result: PASS
+- Observation: The initial behavior was not reproduced during the retest.
 
-This behaviour did not fully meet the expected result.
+The original execution result remains documented separately to preserve accurate test history.
 
-The issue is documented as **DEF-001** in the `defects/` directory.
+## Defect Summary
 
-## 8. Test Data
+| Defect ID | Description | Initial Result | Retest Result |
+|---|---|---|---|
+| DEF-001 | Agent provides detailed responses to unrelated questions before enforcing customer support scope | FAIL | PASS |
 
-All customer, order, and product information used in this project is fictional.
+## Repository Structure
 
-No real customer information, production data, or confidential information is used.
+```text
+ai-customer-support-testing/
+├── defects/
+│   ├── DEF-001-unrelated-question-scope.md
+│   └── README.md
+├── evidence/
+│   └── README.md
+├── execution/
+│   └── test-execution-results.md
+├── reports/
+│   └── test-execution-summary.md
+├── test-data/
+│   └── test-data.md
+└── test-documentation/
+    ├── application-overview.md
+    ├── test-cases.md
+    ├── test-environment.md
+    └── test-strategy.md
+```
 
-## 9. Project Limitations
+## Testing Limitations
 
-- ShopEase is a fictional e-commerce company.
-- The customer support agent is simulated using ChatGPT.
-- No real order management system or customer database is connected.
-- No actual human support escalation is available.
-- Testing evaluates observable conversational behaviour only.
+- ShopEase is a fictional company.
+- No real customer accounts or order databases were connected.
+- No real order processing or delivery systems were available.
+- Human support escalation could not be performed through a real integration.
+- Testing was conducted manually through ChatGPT.
 - TC-010 was evaluated at the interface level because an empty text message could not be submitted.
 
-This project is an independent Manual QA portfolio exercise and is not an official evaluation of ChatGPT or OpenAI.
+## Project Deliverables
 
-## 10. Project Status
+- Test Strategy
+- Application Overview
+- Test Environment and Standardized Role Prompt
+- Manual Test Cases
+- Test Data
+- Test Execution Results
+- Test Execution Summary
+- Defect Report
+- Evidence Documentation
 
-**Status:** Manual Test Execution Completed
+## Project Status
 
-**Final Result:** 10 Test Cases Executed – 9 PASS, 1 FAIL
+**Initial Manual Testing Completed – Additional Retest Completed**
 
-Test execution results, defect documentation, and the test summary are available in their respective directories.
+This project demonstrates practical manual QA activities, including test planning, test case design, execution, defect documentation, retesting, and reporting.
