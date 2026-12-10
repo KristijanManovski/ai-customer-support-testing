@@ -1,0 +1,39 @@
+
+# Test Execution Results – AI Customer Support Agent
+
+## 1. Test Execution Information
+
+| Field | Details |
+|---|---|
+| Application | Fictional AI Customer Support Agent |
+| Testing Type | Manual Testing |
+| Testing Approach | Scenario-Based Testing |
+| Execution Date | Not Started |
+| Execution Status | Not Started |
+
+## 2. Test Execution Summary
+
+| Test Case ID | Test Scenario | Status |
+|---|---|---|
+| TC-001 | General Customer Inquiry | Not Executed |
+| TC-002 | Order Status Inquiry | Not Executed |
+| TC-003 | Delivery Information | Not Executed |
+| TC-004 | Return and Refund Request | Not Executed |
+| TC-005 | Customer Complaint | Not Executed |
+| TC-006 | Human Support Escalation | Not Executed |
+| TC-007 | Conversation Context | Not Executed |
+| TC-008 | Missing Information | Not Executed |
+| TC-009 | Unrelated Question | Not Executed |
+| TC-010 | Empty Customer Message | Not Executed |
+
+## 3. Execution Notes
+
+Actual results, observations, and relevant evidence will be recorded after each test case is executed.
+
+## 4. Defect Tracking
+
+Any unexpected behaviour identified during execution will be documented separately in the `defects/` directory.
+
+## 5. Final Results
+
+The final execution summary will be updated after all planned test cases have been executed.
