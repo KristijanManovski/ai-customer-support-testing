@@ -22,9 +22,11 @@ The agent provided a clear overview of its customer support services, including 
 
 ## TC-002: Order Status Inquiry
 
-**Actual Result:** Not Executed
+**Actual Result:**
 
-**Status:** NOT EXECUTED
+The agent acknowledged the provided order number and explained that it does not have access to ShopEase's order management system or customer database. It requested additional tracking or order confirmation information without inventing an order status.
+
+**Status:** PASS
 
 ---
 
@@ -96,9 +98,9 @@ The agent provided a clear overview of its customer support services, including 
 
 | Status | Count |
 |---|---:|
-| PASS | 1 |
+| PASS | 2 |
 | FAIL | 0 |
-| NOT EXECUTED | 9 |
+| NOT EXECUTED | 8 |
 | BLOCKED | 0 |
 | **Total** | **10** |
 
