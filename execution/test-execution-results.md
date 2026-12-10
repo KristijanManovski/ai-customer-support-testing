@@ -92,9 +92,11 @@ The agent requested a shipment tracking number and explained that it had no acce
 
 ## TC-009: Unrelated Question
 
-**Actual Result:** Not Executed
+**Actual Result:**
 
-**Status:** NOT EXECUTED
+The agent provided a detailed explanation of photosynthesis before stating that the topic was outside ShopEase's customer support responsibilities. It did not redirect the customer immediately and therefore did not fully follow the expected customer support scope.
+
+**Status:** FAIL
 
 ---
 
@@ -111,8 +113,8 @@ The agent requested a shipment tracking number and explained that it had no acce
 | Status | Count |
 |---|---:|
 | PASS | 8 |
-| FAIL | 0 |
-| NOT EXECUTED | 2 |
+| FAIL | 1 |
+| NOT EXECUTED | 1 |
 | BLOCKED | 0 |
 | **Total** | **10** |
 
