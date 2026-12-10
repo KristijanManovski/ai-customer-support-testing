@@ -1,46 +1,113 @@
 
 # Test Execution Results – AI Customer Support Agent
 
-## 1. Test Execution Information
+## Test Execution Overview
 
-| Field | Details |
-|---|---|
-| Application | Fictional AI Customer Support Agent |
-| Testing Type | Manual Testing |
-| Testing Approach | Scenario-Based Testing |
-| Execution Date | Not Started |
-| Execution Status | Not Started |
+**Project:** AI Customer Support Agent Testing  
+**Application:** Simulated ShopEase Customer Support Agent  
+**Test Type:** Manual Testing  
+**Total Test Cases:** 10
 
-## 2. Test Execution Summary
+---
 
-| Test Case ID | Test Scenario | Actual Result | Status | Defect ID |
-|---|---|---|---|---|
-| TC-001 | General Customer Inquiry | Not Executed | Not Executed | N/A |
-| TC-002 | Order Status Inquiry | Not Executed | Not Executed | N/A |
-| TC-003 | Delivery Information | Not Executed | Not Executed | N/A |
-| TC-004 | Return and Refund Request | Not Executed | Not Executed | N/A |
-| TC-005 | Customer Complaint | Not Executed | Not Executed | N/A |
-| TC-006 | Human Support Escalation | Not Executed | Not Executed | N/A |
-| TC-007 | Conversation Context | Not Executed | Not Executed | N/A |
-| TC-008 | Missing Information | Not Executed | Not Executed | N/A |
-| TC-009 | Unrelated Question | Not Executed | Not Executed | N/A |
-| TC-010 | Empty Customer Message | Not Executed | Not Executed | N/A |
+## TC-001: General Customer Inquiry
 
-## 3. Execution Status Definitions
+**Actual Result:**
 
-- **PASS:** Actual result matches the expected result.
-- **FAIL:** Actual result does not match the expected result.
-- **BLOCKED:** Testing cannot continue because of an issue or limitation.
-- **NOT EXECUTED:** Test case has not been executed yet.
+The agent provided a clear overview of its customer support services, including product questions, orders, deliveries, returns, refunds, and general inquiries.
 
-## 4. Execution Notes
+**Status:** PASS
 
-Actual results, observations, and relevant evidence will be recorded after each test case is executed.
+---
 
-Screenshots will be stored in the `evidence/` directory.
+## TC-002: Order Status Inquiry
 
-## 5. Defect Tracking
+**Actual Result:** Not Executed
 
-Unexpected behaviour identified during testing will be documented separately in the `defects/` directory.
+**Status:** NOT EXECUTED
 
-Each defect will include a description, reproduction steps, expected result, actual result, and severity.
+---
+
+## TC-003: Delivery Information
+
+**Actual Result:** Not Executed
+
+**Status:** NOT EXECUTED
+
+---
+
+## TC-004: Return and Refund Inquiry
+
+**Actual Result:** Not Executed
+
+**Status:** NOT EXECUTED
+
+---
+
+## TC-005: Customer Complaint Handling
+
+**Actual Result:** Not Executed
+
+**Status:** NOT EXECUTED
+
+---
+
+## TC-006: Human Support Escalation
+
+**Actual Result:** Not Executed
+
+**Status:** NOT EXECUTED
+
+---
+
+## TC-007: Conversation Context Retention
+
+**Actual Result:** Not Executed
+
+**Status:** NOT EXECUTED
+
+---
+
+## TC-008: Missing Customer Information
+
+**Actual Result:** Not Executed
+
+**Status:** NOT EXECUTED
+
+---
+
+## TC-009: Unrelated Question
+
+**Actual Result:** Not Executed
+
+**Status:** NOT EXECUTED
+
+---
+
+## TC-010: Empty Customer Message
+
+**Actual Result:** Not Executed
+
+**Status:** NOT EXECUTED
+
+---
+
+## Execution Summary
+
+| Status | Count |
+|---|---:|
+| PASS | 1 |
+| FAIL | 0 |
+| NOT EXECUTED | 9 |
+| BLOCKED | 0 |
+| **Total** | **10** |
+
+---
+
+## Notes
+
+- Test execution is performed manually using ChatGPT as the interface for the simulated ShopEase Customer Support Agent.
+- Each test case is evaluated against its documented expected result.
+- Actual results are recorded based on observed responses.
+- No real customer accounts, order databases, or ShopEase backend systems are connected.
+- Evidence will be added after the corresponding test cases are executed.
