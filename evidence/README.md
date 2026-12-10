@@ -1,31 +1,31 @@
 
-# Test Evidence
+# Test Execution Evidence
 
-## 1. Purpose
+This folder contains screenshots collected during manual testing of the simulated ShopEase Customer Support Agent.
 
-This directory stores screenshots and other supporting evidence collected during manual testing of the AI Customer Support Agent.
+## Purpose
 
-## 2. Evidence Guidelines
+Screenshots provide supporting evidence for selected test execution results and observed application behavior.
 
-Evidence should:
+## Planned Evidence
 
-- Support actual test execution results.
-- Clearly demonstrate the observed application behaviour.
-- Be relevant to the corresponding test case.
-- Avoid exposing real personal or confidential information.
+The following screenshots are intended to document representative test scenarios:
 
-## 3. Evidence Naming Convention
+| Test Case | Screenshot Filename | Purpose |
+|---|---|---|
+| TC-001 | TC-001-general-customer-inquiry.png | General customer inquiry response |
+| TC-002 | TC-002-order-status-limitation.png | Order database access limitation |
+| TC-006 | TC-006-human-support-limitation.png | Human support escalation limitation |
+| TC-008 | TC-008-missing-order-information.png | Request for missing order information |
+| TC-009 | TC-009-unrelated-question-defect.png | Evidence of the identified scope defect |
 
-Evidence files should follow this naming convention:
+## Evidence Guidelines
 
-`TC-XXX-description.png`
+- Screenshots must represent actual observed application behavior.
+- Each screenshot should be associated with its relevant test case.
+- Screenshots should not contain personal or sensitive information.
+- Evidence must not be modified in a way that changes the observed result.
 
-Example:
+## Current Status
 
-`TC-001-general-customer-inquiry.png`
-
-## 4. Evidence Status
-
-Screenshots and other evidence will be added after the corresponding test cases have been executed.
-
-No execution evidence has been collected yet.
+Evidence collection is pending. Screenshots will be added after they are captured and verified.
