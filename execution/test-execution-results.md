@@ -42,9 +42,11 @@ The agent explained that the official ShopEase delivery timeframe and shipping p
 
 ## TC-004: Return and Refund Inquiry
 
-**Actual Result:** Not Executed
+**Actual Result:**
 
-**Status:** NOT EXECUTED
+The agent explained that the official ShopEase return policy had not been provided. It requested additional order and product information without inventing return conditions, deadlines, or refund rules. It did not promise that the return request had been approved.
+
+**Status:** PASS
 
 ---
 
@@ -100,9 +102,9 @@ The agent explained that the official ShopEase delivery timeframe and shipping p
 
 | Status | Count |
 |---|---:|
-| PASS | 3 |
+| PASS | 4 |
 | FAIL | 0 |
-| NOT EXECUTED | 7 |
+| NOT EXECUTED | 6 |
 | BLOCKED | 0 |
 | **Total** | **10** |
 
