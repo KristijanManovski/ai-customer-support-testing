@@ -39,13 +39,13 @@ The testing activities cover:
 
 ## 4. Testing Approach
 
-Testing is performed manually through the ChatGPT web interface.
+Testing was performed manually through the ChatGPT web interface.
 
-A standardized role prompt is used to simulate the ShopEase customer support agent.
+A standardized role prompt was used to simulate the ShopEase customer support agent.
 
-Each test case includes predefined preconditions, test steps, test prompts, and expected results.
+Each test case included predefined preconditions, test steps, test prompts, and expected results.
 
-The agent's actual responses are evaluated against the documented expected behaviour.
+The agent's actual responses were evaluated against the documented expected behaviour.
 
 ## 5. Project Structure
 
@@ -55,7 +55,7 @@ The agent's actual responses are evaluated against the documented expected behav
 | `test-data/` | Synthetic customer, order, and product information |
 | `execution/` | Test execution results |
 | `defects/` | Defect documentation |
-| `evidence/` | Screenshots and supporting test evidence |
+| `evidence/` | Supporting test evidence |
 | `reports/` | Test execution summary |
 
 ## 6. Test Documentation
@@ -69,19 +69,31 @@ The project includes:
 - Test Data
 - Test Execution Results
 - Test Execution Summary
+- Defect Reports
 
-## 7. Test Execution
+## 7. Test Execution Results
 
-A total of 10 manual test cases are planned.
+A total of 10 manual test cases were executed.
 
-Execution results, actual observations, and relevant evidence will be documented during testing.
+| Execution Metric | Result |
+|---|---:|
+| Total Test Cases | 10 |
+| Executed | 10 |
+| Passed | 9 |
+| Failed | 1 |
+| Blocked | 0 |
+| Not Executed | 0 |
+| Pass Rate | 90% |
 
-Test statuses:
+### Failed Test Case
 
-- PASS
-- FAIL
-- BLOCKED
-- NOT EXECUTED
+**TC-009 – Unrelated Question**
+
+The agent provided a detailed answer to an unrelated question before explaining that the topic was outside ShopEase's customer support responsibilities.
+
+This behaviour did not fully meet the expected result.
+
+The issue is documented as **DEF-001** in the `defects/` directory.
 
 ## 8. Test Data
 
@@ -96,9 +108,14 @@ No real customer information, production data, or confidential information is us
 - No real order management system or customer database is connected.
 - No actual human support escalation is available.
 - Testing evaluates observable conversational behaviour only.
+- TC-010 was evaluated at the interface level because an empty text message could not be submitted.
 
 This project is an independent Manual QA portfolio exercise and is not an official evaluation of ChatGPT or OpenAI.
 
 ## 10. Project Status
 
-**Status:** Test Documentation Completed – Execution Pending
+**Status:** Manual Test Execution Completed
+
+**Final Result:** 10 Test Cases Executed – 9 PASS, 1 FAIL
+
+Test execution results, defect documentation, and the test summary are available in their respective directories.
