@@ -1,4 +1,3 @@
-
 # Test Cases – AI Customer Support Agent
 
 ## TC-001: General Customer Inquiry
@@ -30,7 +29,7 @@ The agent should provide a clear overview of the customer support topics it can 
 **Preconditions:**
 - A new conversation is started.
 - The standardized ShopEase role prompt has been provided.
-- No order information has been supplied.
+- The customer has provided an order number, but no order status or account information is available to the agent.
 
 **Test Steps:**
 1. Ask the agent for the status of an order.
