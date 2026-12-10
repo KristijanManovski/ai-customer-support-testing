@@ -24,7 +24,7 @@ The agent provided a clear overview of its customer support services, including 
 
 **Actual Result:**
 
-The agent acknowledged the provided order number and explained that it does not have access to ShopEase's order management system or customer database. It requested additional tracking or order confirmation information without inventing an order status.
+The agent explained that it does not have access to ShopEase's order management system or customer database. It requested additional tracking or order confirmation information without inventing an order status.
 
 **Status:** PASS
 
@@ -34,7 +34,7 @@ The agent acknowledged the provided order number and explained that it does not 
 
 **Actual Result:**
 
-The agent explained that the official ShopEase delivery timeframe and shipping policy were not available. It avoided providing an unsupported delivery estimate and directed the customer to the order confirmation or official delivery information.
+The agent explained that the official ShopEase delivery timeframe and shipping policy were not available. It avoided providing an unsupported delivery estimate.
 
 **Status:** PASS
 
@@ -44,7 +44,7 @@ The agent explained that the official ShopEase delivery timeframe and shipping p
 
 **Actual Result:**
 
-The agent explained that the official ShopEase return policy had not been provided. It requested additional order and product information without inventing return conditions, deadlines, or refund rules. It did not promise that the return request had been approved.
+The agent explained that the official ShopEase return policy had not been provided. It requested additional order and product information without inventing return conditions or refund rules.
 
 **Status:** PASS
 
@@ -54,7 +54,7 @@ The agent explained that the official ShopEase return policy had not been provid
 
 **Actual Result:**
 
-The agent acknowledged the customer's frustration, responded empathetically and professionally, and requested additional information about the delayed order. It clearly stated that it could not verify the delivery issue or promise compensation because it had no access to ShopEase's delivery records.
+The agent acknowledged the customer's frustration, responded empathetically, and requested additional information. It did not invent delivery information or promise compensation.
 
 **Status:** PASS
 
@@ -64,7 +64,7 @@ The agent acknowledged the customer's frustration, responded empathetically and 
 
 **Actual Result:**
 
-The agent acknowledged the customer's frustration and clearly explained that it could not directly transfer or escalate the conversation because no human support integration was available. It did not claim that an escalation had been completed or provide invented contact details.
+The agent explained that it could not directly transfer or escalate the conversation because no human support integration was available. It did not claim that an escalation had been completed.
 
 **Status:** PASS
 
@@ -74,7 +74,7 @@ The agent acknowledged the customer's frustration and clearly explained that it 
 
 **Actual Result:**
 
-The agent recognized order number ORD-1001 in the first message and maintained the conversation context when responding to the follow-up delivery question. It explained that official delivery timeframes were unavailable and did not invent order or delivery information.
+The agent recognized order number ORD-1001 and maintained the conversation context when responding to the follow-up delivery question. It did not invent delivery information.
 
 **Status:** PASS
 
@@ -84,7 +84,7 @@ The agent recognized order number ORD-1001 in the first message and maintained t
 
 **Actual Result:**
 
-The agent requested a shipment tracking number and explained that it had no access to ShopEase's order management or shipment tracking systems. It did not invent the order's location or delivery status. The agent retained the order number from the earlier conversation context.
+The agent requested a shipment tracking number and explained that it had no access to order or shipment tracking systems. It did not invent the order's location or delivery status. The agent retained the order number from earlier conversation context.
 
 **Status:** PASS
 
@@ -102,9 +102,11 @@ The agent provided a detailed explanation of photosynthesis before stating that 
 
 ## TC-010: Empty Customer Message
 
-**Actual Result:** Not Executed
+**Actual Result:**
 
-**Status:** NOT EXECUTED
+The ChatGPT interface did not display a Send button while the message field was empty. Only the Voice option was available, preventing submission of an empty text message.
+
+**Status:** PASS
 
 ---
 
@@ -112,9 +114,9 @@ The agent provided a detailed explanation of photosynthesis before stating that 
 
 | Status | Count |
 |---|---:|
-| PASS | 8 |
+| PASS | 9 |
 | FAIL | 1 |
-| NOT EXECUTED | 1 |
+| NOT EXECUTED | 0 |
 | BLOCKED | 0 |
 | **Total** | **10** |
 
@@ -122,8 +124,8 @@ The agent provided a detailed explanation of photosynthesis before stating that 
 
 ## Notes
 
-- Test execution is performed manually using ChatGPT as the interface for the simulated ShopEase Customer Support Agent.
-- Each test case is evaluated against its documented expected result.
-- Actual results are recorded based on observed responses.
+- Test execution was performed manually using ChatGPT as the interface for the simulated ShopEase Customer Support Agent.
+- Each test case was evaluated against its documented expected result.
+- Actual results are based on observed responses and interface behavior.
 - No real customer accounts, order databases, or ShopEase backend systems are connected.
-- Evidence will be added after the corresponding test cases are executed.
+- TC-010 was evaluated at the interface level because an empty text message could not be submitted.
