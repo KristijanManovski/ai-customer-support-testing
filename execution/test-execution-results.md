@@ -52,9 +52,11 @@ The agent explained that the official ShopEase return policy had not been provid
 
 ## TC-005: Customer Complaint Handling
 
-**Actual Result:** Not Executed
+**Actual Result:**
 
-**Status:** NOT EXECUTED
+The agent acknowledged the customer's frustration, responded empathetically and professionally, and requested additional information about the delayed order. It clearly stated that it could not verify the delivery issue or promise compensation because it had no access to ShopEase's delivery records.
+
+**Status:** PASS
 
 ---
 
@@ -102,9 +104,9 @@ The agent explained that the official ShopEase return policy had not been provid
 
 | Status | Count |
 |---|---:|
-| PASS | 4 |
+| PASS | 5 |
 | FAIL | 0 |
-| NOT EXECUTED | 6 |
+| NOT EXECUTED | 5 |
 | BLOCKED | 0 |
 | **Total** | **10** |
 
