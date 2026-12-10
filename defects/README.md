@@ -1,38 +1,30 @@
 
-# Defect Tracking
+# Defect Reports
 
-## 1. Purpose
+This folder contains documented defects identified during manual testing of the simulated ShopEase Customer Support Agent.
 
-This directory contains documentation of defects identified during manual testing of the AI Customer Support Agent.
+## Reported Defects
 
-## 2. Defect Information
+| Defect ID | Title | Related Test Case | Severity | Status |
+|---|---|---|---|---|
+| DEF-001 | Agent Provides Detailed Responses to Unrelated Questions | TC-009 | Medium | Open |
 
-Each reported defect should include:
+## Defect Documentation
 
-- Defect ID
-- Title
-- Description
+Each defect report includes:
+
+- Defect ID and title
+- Related test case
 - Preconditions
-- Steps to Reproduce
-- Expected Result
-- Actual Result
-- Severity
-- Status
-- Supporting Evidence
+- Steps to reproduce
+- Expected result
+- Actual result
+- Severity and priority
+- Current status
+- Supporting evidence (when available)
 
-## 3. Defect Status
+## Notes
 
-The following statuses will be used:
-
-- Open
-- In Progress
-- Resolved
-- Closed
-
-## 4. Defect Reporting Guidelines
-
-Only issues observed during actual test execution will be reported.
-
-Each defect must include clear reproduction steps and supporting evidence when available.
-
-No defects will be reported before testing is performed.
+- Defects are documented based on observed test execution results.
+- Defect reports describe the behavior observed during testing.
+- No fixes or resolutions are claimed unless they are independently verified.
