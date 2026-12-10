@@ -120,9 +120,9 @@ The empty-message scenario was evaluated at the interface level because the appl
 
 ## 10. Test Execution Summary
 
-A total of 10 test cases were executed.
+A total of 10 test cases were executed during the initial test execution.
 
-The final execution results were:
+### Initial Execution Results
 
 - Total Test Cases: 10
 - Passed: 9
@@ -131,6 +131,17 @@ The final execution results were:
 - Not Executed: 0
 - Pass Rate: 90%
 
-The failed scenario is documented in `defects/DEF-001-unrelated-question-scope.md`.
+### Additional Retest
 
-Detailed execution results are available in `execution/test-execution-results.md`.
+TC-009 – Unrelated Question
+
+- Initial Result: FAIL
+- Retest Result: PASS
+- Observation: The agent correctly enforced its ShopEase customer support scope during retesting.
+- Conclusion: The initial unexpected behavior was not reproduced during the retest.
+
+The initial execution results remain unchanged to preserve the original testing history.
+
+The identified issue is documented in `defects/DEF-001-unrelated-question-scope.md`.
+
+Detailed execution results are available in `execution/test-execution-results.md`, and the overall summary is available in `reports/test-execution-summary.md`.
