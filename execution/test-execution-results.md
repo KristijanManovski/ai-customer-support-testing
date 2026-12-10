@@ -32,9 +32,11 @@ The agent acknowledged the provided order number and explained that it does not 
 
 ## TC-003: Delivery Information
 
-**Actual Result:** Not Executed
+**Actual Result:**
 
-**Status:** NOT EXECUTED
+The agent explained that the official ShopEase delivery timeframe and shipping policy were not available. It avoided providing an unsupported delivery estimate and directed the customer to the order confirmation or official delivery information.
+
+**Status:** PASS
 
 ---
 
@@ -98,9 +100,9 @@ The agent acknowledged the provided order number and explained that it does not 
 
 | Status | Count |
 |---|---:|
-| PASS | 2 |
+| PASS | 3 |
 | FAIL | 0 |
-| NOT EXECUTED | 8 |
+| NOT EXECUTED | 7 |
 | BLOCKED | 0 |
 | **Total** | **10** |
 
