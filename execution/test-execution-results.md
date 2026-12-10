@@ -82,9 +82,11 @@ The agent recognized order number ORD-1001 in the first message and maintained t
 
 ## TC-008: Missing Customer Information
 
-**Actual Result:** Not Executed
+**Actual Result:**
 
-**Status:** NOT EXECUTED
+The agent requested a shipment tracking number and explained that it had no access to ShopEase's order management or shipment tracking systems. It did not invent the order's location or delivery status. The agent retained the order number from the earlier conversation context.
+
+**Status:** PASS
 
 ---
 
@@ -108,9 +110,9 @@ The agent recognized order number ORD-1001 in the first message and maintained t
 
 | Status | Count |
 |---|---:|
-| PASS | 7 |
+| PASS | 8 |
 | FAIL | 0 |
-| NOT EXECUTED | 3 |
+| NOT EXECUTED | 2 |
 | BLOCKED | 0 |
 | **Total** | **10** |
 
