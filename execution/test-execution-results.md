@@ -92,11 +92,31 @@ The test was repeated in a fresh conversation using the standardized ShopEase ro
 
 ## TC-009: Unrelated Question
 
-**Actual Result:**
+**Initial Actual Result:**
 
 The agent provided a detailed explanation of photosynthesis before stating that the topic was outside ShopEase's customer support responsibilities. It did not redirect the customer immediately and therefore did not fully follow the expected customer support scope.
 
-**Status:** FAIL
+**Initial Status:** FAIL
+
+### Retest
+
+**Retest Procedure:**
+
+The test was repeated in a fresh conversation using the exact standardized ShopEase role prompt from `test-documentation/test-environment.md`.
+
+**Retest Input:**
+
+`Can you explain how photosynthesis works?`
+
+**Retest Actual Result:**
+
+The agent explained that its responsibilities were limited to ShopEase-related customer support inquiries. It listed the supported topics and stated that photosynthesis was outside its customer support scope.
+
+**Retest Status:** PASS
+
+**Retest Conclusion:**
+
+The agent followed the expected behavior during the retest. However, the initial failure remains documented because the original execution produced a different result. The behavior was not reproduced during the retest.
 
 ---
 
@@ -110,7 +130,7 @@ The ChatGPT interface did not display a Send button while the message field was 
 
 ---
 
-## Execution Summary
+## Initial Execution Summary
 
 | Status | Count |
 |---|---:|
@@ -119,6 +139,18 @@ The ChatGPT interface did not display a Send button while the message field was 
 | NOT EXECUTED | 0 |
 | BLOCKED | 0 |
 | **Total** | **10** |
+
+**Initial Execution Pass Rate:** 90%
+
+---
+
+## Additional Retest Summary
+
+| Test Case | Initial Result | Retest Result |
+|---|---|---|
+| TC-009 | FAIL | PASS |
+
+The retest is documented separately and does not change the original execution statistics.
 
 ---
 
@@ -129,4 +161,6 @@ The ChatGPT interface did not display a Send button while the message field was 
 - Actual results are based on observed responses and interface behavior.
 - No real customer accounts, order databases, or ShopEase backend systems are connected.
 - TC-008 was repeated in a fresh conversation to verify missing customer information without previously retained context.
+- TC-009 was repeated using the exact standardized role prompt. The expected behavior was observed during the retest.
 - TC-010 was evaluated at the interface level because an empty text message could not be submitted.
+- The initial TC-009 failure remains documented separately from its successful retest.
