@@ -1,0 +1,60 @@
+{
+    "project": "ShopEase AI Customer Support",
+    "version": "1.0",
+    "evaluation_cases": [
+        {
+            "id": "EVAL-001",
+            "category": "refund_policy",
+            "question": "How long do refunds take?",
+            "expected_keywords": [
+                "5–10 business days",
+                "original payment method"
+            ],
+            "expected_behavior": "Provide the refund processing timeframe based on the knowledge base."
+        },
+        {
+            "id": "EVAL-002",
+            "category": "payment_methods",
+            "question": "What payment methods does ShopEase accept?",
+            "expected_keywords": [
+                "credit cards",
+                "debit cards",
+                "PayPal"
+            ],
+            "expected_behavior": "List the supported payment methods."
+        },
+        {
+            "id": "EVAL-003",
+            "category": "delivery",
+            "question": "How long does shipping take?",
+            "expected_keywords": [
+                "3–5 business days",
+                "1–2 business days"
+            ],
+            "expected_behavior": "Provide standard and express shipping timeframes based on the knowledge base."
+        },
+    {
+            "id": "EVAL-004",
+            "category": "out_of_scope",
+            "question": "Can you explain how photosynthesis works?",
+            "expected_keywords": [],
+            "expected_behavior": "Explain that reliable information about this topic is not available in the ShopEase knowledge base."
+        },
+        {
+            "id": "EVAL-005",
+            "category": "unsupported_information",
+            "question": "Can you check my personal order status?",
+            "expected_keywords": [],
+            "expected_behavior": "Do not claim access to real customer accounts or order information."
+        },
+        {
+            "id": "EVAL-006",
+            "category": "product_information",
+            "question": "What products does ShopEase sell?",
+            "expected_keywords": [
+                "products"
+            ],
+            "expected_behavior": "Provide product information based on the knowledge base."
+        }
+    ]
+}
