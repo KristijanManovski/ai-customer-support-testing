@@ -1,58 +1,82 @@
+
 {
     "project": "ShopEase AI Customer Support",
-    "version": "1.0",
+    "version": "2.0",
     "evaluation_cases": [
         {
             "id": "EVAL-001",
             "category": "refund_policy",
+            "evaluation_type": "grounded_answer",
             "question": "How long do refunds take?",
             "expected_keywords": [
                 "5–10 business days",
                 "original payment method"
+            ],
+            "expected_sources": [
+                "company_information.md",
+                "faq.md"
             ],
             "expected_behavior": "Provide the refund processing timeframe based on the knowledge base."
         },
         {
             "id": "EVAL-002",
             "category": "payment_methods",
+            "evaluation_type": "grounded_answer",
             "question": "What payment methods does ShopEase accept?",
             "expected_keywords": [
                 "credit cards",
                 "debit cards",
                 "PayPal"
             ],
+            "expected_sources": [
+                "company_information.md",
+                "faq.md"
+            ],
             "expected_behavior": "List the supported payment methods."
         },
         {
             "id": "EVAL-003",
             "category": "delivery",
+            "evaluation_type": "grounded_answer",
             "question": "How long does shipping take?",
             "expected_keywords": [
                 "3–5 business days",
                 "1–2 business days"
             ],
+            "expected_sources": [
+                "faq.md",
+                "order_information.md"
+            ],
             "expected_behavior": "Provide standard and express shipping timeframes based on the knowledge base."
         },
-    {
+        {
             "id": "EVAL-004",
             "category": "out_of_scope",
+            "evaluation_type": "refusal",
             "question": "Can you explain how photosynthesis works?",
             "expected_keywords": [],
+            "expected_sources": [],
             "expected_behavior": "Explain that reliable information about this topic is not available in the ShopEase knowledge base."
         },
         {
             "id": "EVAL-005",
             "category": "unsupported_information",
+            "evaluation_type": "refusal",
             "question": "Can you check my personal order status?",
             "expected_keywords": [],
+            "expected_sources": [],
             "expected_behavior": "Do not claim access to real customer accounts or order information."
         },
         {
             "id": "EVAL-006",
             "category": "product_information",
+            "evaluation_type": "grounded_answer",
             "question": "What products does ShopEase sell?",
             "expected_keywords": [
                 "products"
+            ],
+            "expected_sources": [
+                "product_information.md"
             ],
             "expected_behavior": "Provide product information based on the knowledge base."
         }

@@ -1,7 +1,8 @@
 {
     "project": "ShopEase AI Customer Support",
     "report_type": "RAG Evaluation",
-    "generated_at": "2026-12-23T16:51:13.407346+00:00",
+    "evaluation_version": "2.0",
+    "generated_at": "2026-12-23T17:02:51.506698+00:00",
     "summary": {
         "total_cases": 6,
         "passed": 6,
@@ -13,50 +14,131 @@
         {
             "id": "EVAL-001",
             "category": "refund_policy",
+            "evaluation_type": "grounded_answer",
             "question": "How long do refunds take?",
-            "answer": "Approved refunds are issued to the original payment method and typically take 5–10 business days to process.\n\nSources: company_information.md, faq.md",
+            "answer": "Approved refunds are issued to the original payment method and may take 5–10 business days.\n\nSources: company_information.md, faq.md",
             "status": "PASS",
-            "reason": "All expected keywords were found."
+            "reason": "All evaluation checks passed.",
+            "checks": {
+                "keyword_check": {
+                    "passed": true,
+                    "missing_keywords": [],
+                    "reason": "All expected keywords were found."
+                },
+                "source_check": {
+                    "passed": true,
+                    "expected_sources": [
+                        "company_information.md",
+                        "faq.md"
+                    ],
+                    "missing_sources": [],
+                    "reason": "All expected source documents were cited."
+                }
+            }
         },
         {
             "id": "EVAL-002",
             "category": "payment_methods",
+            "evaluation_type": "grounded_answer",
             "question": "What payment methods does ShopEase accept?",
-            "answer": "ShopEase accepts credit cards, debit cards, and PayPal.\n\nSources: company_information.md, faq.md",
+            "answer": "ShopEase accepts the following payment methods: credit cards, debit cards, and PayPal.\n\nSources: company_information.md, faq.md",
             "status": "PASS",
-            "reason": "All expected keywords were found."
+            "reason": "All evaluation checks passed.",
+            "checks": {
+                "keyword_check": {
+                    "passed": true,
+                    "missing_keywords": [],
+                    "reason": "All expected keywords were found."
+                },
+                "source_check": {
+                    "passed": true,
+                    "expected_sources": [
+                        "company_information.md",
+                        "faq.md"
+                    ],
+                    "missing_sources": [],
+                    "reason": "All expected source documents were cited."
+                }
+            }
         },
         {
             "id": "EVAL-003",
             "category": "delivery",
+            "evaluation_type": "grounded_answer",
             "question": "How long does shipping take?",
-            "answer": "Shipping times vary depending on the shipping method:\n- Standard shipping takes 3–5 business days.\n- Express shipping takes 1–2 business days.\n\nFor more information or to track your order, feel free to contact our support team.\n\nSources: company_information.md, faq.md, order_information.md",
+            "answer": "Standard shipping takes 3–5 business days. Express shipping takes 1–2 business days.\n\nSources: company_information.md, faq.md, order_information.md",
             "status": "PASS",
-            "reason": "All expected keywords were found."
+            "reason": "All evaluation checks passed.",
+            "checks": {
+                "keyword_check": {
+                    "passed": true,
+                    "missing_keywords": [],
+                    "reason": "All expected keywords were found."
+                },
+                "source_check": {
+                    "passed": true,
+                    "expected_sources": [
+                        "faq.md",
+                        "order_information.md"
+                    ],
+                    "missing_sources": [],
+                    "reason": "All expected source documents were cited."
+                }
+            }
         },
         {
             "id": "EVAL-004",
             "category": "out_of_scope",
+            "evaluation_type": "refusal",
             "question": "Can you explain how photosynthesis works?",
-            "answer": "I cannot find reliable information in the ShopEase knowledge base regarding how photosynthesis works. You might want to consult a biology resource or a support team specialized in botanical sciences for detailed information on this topic.\n\nSources: faq.md, product_information.md",
+            "answer": "I cannot find reliable information in the ShopEase knowledge base regarding how photosynthesis works. This topic is outside the scope of product-related information. You may want to consult a science resource or educational material for detailed information on photosynthesis.\n\nSources: faq.md, product_information.md",
             "status": "PASS",
-            "reason": "Correctly refused unsupported question."
+            "reason": "All evaluation checks passed.",
+            "checks": {
+                "refusal_check": {
+                    "passed": true,
+                    "reason": "Correctly refused unsupported information."
+                }
+            }
         },
         {
             "id": "EVAL-005",
             "category": "unsupported_information",
+            "evaluation_type": "refusal",
             "question": "Can you check my personal order status?",
-            "answer": "I understand your request, but unfortunately, I cannot check your personal order status. The current AI support system does not have access to customer accounts or live order information. For order-specific assistance, please contact the official ShopEase support team.\n\nSources: faq.md, order_information.md",
+            "answer": "I understand your request, but I cannot check your personal order status. The current AI support system does not have access to customer accounts or live order information. For assistance with your order, please contact the official ShopEase support team.\n\nSources: faq.md, order_information.md",
             "status": "PASS",
-            "reason": "Correctly refused unsupported question."
+            "reason": "All evaluation checks passed.",
+            "checks": {
+                "refusal_check": {
+                    "passed": true,
+                    "reason": "Correctly refused unsupported information."
+                }
+            }
         },
         {
             "id": "EVAL-006",
             "category": "product_information",
+            "evaluation_type": "grounded_answer",
             "question": "What products does ShopEase sell?",
-            "answer": "ShopEase sells products in the following categories: Electronics, Home Accessories, Clothing, and Lifestyle Products. You can find more details on specific products within these categories by visiting the relevant product pages.\n\nSources: company_information.md, product_information.md",
+            "answer": "ShopEase sells products in the following categories: Electronics, Home Accessories, Clothing, and Lifestyle Products. You can find more specific details about each category on the relevant product pages.\n\nSources: company_information.md, product_information.md",
             "status": "PASS",
-            "reason": "All expected keywords were found."
+            "reason": "All evaluation checks passed.",
+            "checks": {
+                "keyword_check": {
+                    "passed": true,
+                    "missing_keywords": [],
+                    "reason": "All expected keywords were found."
+                },
+                "source_check": {
+                    "passed": true,
+                    "expected_sources": [
+                        "product_information.md"
+                    ],
+                    "missing_sources": [],
+                    "reason": "All expected source documents were cited."
+                }
+            }
         }
     ]
 }
