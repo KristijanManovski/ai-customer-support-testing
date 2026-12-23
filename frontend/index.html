@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase AI Customer Support</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <header class="chat-header">
+            <div class="brand">
+                <div class="brand-icon">S</div>
+                <div>
+                    <h1>ShopEase Support</h1>
+                    <p><span class="status-dot"></span> AI Assistant Online</p>
+                </div>
+            </div>
+            <span class="header-label">CUSTOMER SUPPORT</span>
+        </header>
+
+        <main class="chat-main">
+
+            <div class="welcome-section">
+                <div class="welcome-icon">S</div>
+                <h2>Welcome to ShopEase!</h2>
+                <p>I'm your AI support assistant. How can I help you today?</p>
+            </div>
+
+            <div id="chat-messages" class="chat-messages">
+                <div class="message assistant-message">
+                    <div class="message-avatar">S</div>
+                    <div class="message-content">
+                        <div class="message-bubble">
+                            Hello! Welcome to ShopEase. You can ask me about
+                            shipping, returns, refunds, products, and more.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+
+        <footer class="chat-footer">
+            <form id="chat-form">
+                <input
+                    type="text"
+                    id="message-input"
+                    placeholder="Type your message..."
+                    maxlength="2000"
+                    autocomplete="off"
+                    required
+                >
+                <button type="submit" id="send-button">Send</button>
+            </form>
+            <p class="footer-note">
+                ShopEase AI Support · Powered by local AI
+            </p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
