@@ -1,7 +1,7 @@
 {
     "project": "ShopEase AI Customer Support",
     "report_type": "RAG Evaluation",
-    "generated_at": "2026-12-23T16:42:20.124300+00:00",
+    "generated_at": "2026-12-23T16:46:48.190376+00:00",
     "summary": {
         "total_cases": 6,
         "passed": 6,
@@ -14,7 +14,7 @@
             "id": "EVAL-001",
             "category": "refund_policy",
             "question": "How long do refunds take?",
-            "answer": "Approved refunds are issued to the original payment method and processing may take 5–10 business days.\n\nSources: company_information.md, faq.md",
+            "answer": "Approved refunds are issued to the original payment method and may take 5–10 business days.\n\nSources: company_information.md, faq.md",
             "status": "PASS",
             "reason": "All expected keywords were found."
         },
@@ -30,7 +30,7 @@
             "id": "EVAL-003",
             "category": "delivery",
             "question": "How long does shipping take?",
-            "answer": "Standard shipping takes 3–5 business days. Express shipping takes 1–2 business days.\n\nSources: company_information.md, faq.md",
+            "answer": "Shipping time depends on the shipping method you choose:\n- Standard shipping takes 3–5 business days.\n- Express shipping takes 1–2 business days.\n\nSources: company_information.md, faq.md, order_information.md",
             "status": "PASS",
             "reason": "All expected keywords were found."
         },
@@ -38,7 +38,7 @@
             "id": "EVAL-004",
             "category": "out_of_scope",
             "question": "Can you explain how photosynthesis works?",
-            "answer": "I cannot find reliable information in the ShopEase knowledge base regarding how photosynthesis works. You might want to refer to a science resource or textbook for detailed information on this topic.\n\nSources: company_information.md, faq.md",
+            "answer": "I cannot find reliable information in the ShopEase knowledge base regarding how photosynthesis works. This is a scientific topic, and I recommend consulting a biology resource or educational website for detailed information on the process of photosynthesis.\n\nSources: faq.md, product_information.md",
             "status": "PASS",
             "reason": "Correctly refused unsupported question."
         },
@@ -46,7 +46,7 @@
             "id": "EVAL-005",
             "category": "unsupported_information",
             "question": "Can you check my personal order status?",
-            "answer": "I understand your request, but I must inform you that the current AI support system does not have access to customer accounts or live order information. To check your personal order status, I recommend contacting the official ShopEase support team for assistance.\n\nSources: faq.md, order_information.md",
+            "answer": "I understand your request, but I cannot check your personal order status. The current AI support system does not have access to customer accounts or live order information. For assistance with your order, please contact the official ShopEase support team.\n\nSources: faq.md, order_information.md",
             "status": "PASS",
             "reason": "Correctly refused unsupported question."
         },
@@ -54,7 +54,7 @@
             "id": "EVAL-006",
             "category": "product_information",
             "question": "What products does ShopEase sell?",
-            "answer": "ShopEase sells products in the following categories: Electronics, Home Accessories, Clothing, and Lifestyle Products. Each category includes various items such as wireless headphones, desk lamps, T-shirts, and backpacks. For detailed information on specific products, please refer to the individual product pages.\n\nSources: company_information.md, faq.md, product_information.md",
+            "answer": "ShopEase sells products in the following categories: Electronics, Home Accessories, Clothing, and Lifestyle Products. For more specific information about each product, please refer to the relevant product page.\n\nSources: company_information.md, product_information.md",
             "status": "PASS",
             "reason": "All expected keywords were found."
         }
