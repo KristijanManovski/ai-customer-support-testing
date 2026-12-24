@@ -1,0 +1,104 @@
+{
+    "project": "ShopEase AI Customer Support",
+    "test_type": "RAG Performance Testing",
+    "generated_at": "2026-12-24T13:53:13.538322+00:00",
+    "total_questions": 5,
+    "repetitions_per_question": 3,
+    "total_measurements": 15,
+    "average_response_time_seconds": 2.76,
+    "fastest_response_seconds": 2.38,
+    "slowest_response_seconds": 3.48,
+    "all_responses_received": true,
+    "results": [
+        {
+            "question": "How long do refunds take?",
+            "run": 1,
+            "response_time_seconds": 2.58,
+            "answer_received": true
+        },
+        {
+            "question": "How long do refunds take?",
+            "run": 2,
+            "response_time_seconds": 2.52,
+            "answer_received": true
+        },
+        {
+            "question": "How long do refunds take?",
+            "run": 3,
+            "response_time_seconds": 2.57,
+            "answer_received": true
+        },
+        {
+            "question": "What payment methods does ShopEase accept?",
+            "run": 1,
+            "response_time_seconds": 2.77,
+            "answer_received": true
+        },
+        {
+            "question": "What payment methods does ShopEase accept?",
+            "run": 2,
+            "response_time_seconds": 2.5,
+            "answer_received": true
+        },
+        {
+            "question": "What payment methods does ShopEase accept?",
+            "run": 3,
+            "response_time_seconds": 2.48,
+            "answer_received": true
+        },
+        {
+            "question": "How long does standard shipping take?",
+            "run": 1,
+            "response_time_seconds": 2.64,
+            "answer_received": true
+        },
+        {
+            "question": "How long does standard shipping take?",
+            "run": 2,
+            "response_time_seconds": 2.38,
+            "answer_received": true
+        },
+        {
+            "question": "How long does standard shipping take?",
+            "run": 3,
+            "response_time_seconds": 2.4,
+            "answer_received": true
+        },
+        {
+            "question": "What products does ShopEase sell?",
+            "run": 1,
+            "response_time_seconds": 2.93,
+            "answer_received": true
+        },
+        {
+            "question": "What products does ShopEase sell?",
+            "run": 2,
+            "response_time_seconds": 3.48,
+            "answer_received": true
+        },
+        {
+            "question": "What products does ShopEase sell?",
+            "run": 3,
+            "response_time_seconds": 2.84,
+            "answer_received": true
+        },
+        {
+            "question": "What is the return policy?",
+            "run": 1,
+            "response_time_seconds": 3.24,
+            "answer_received": true
+        },
+        {
+            "question": "What is the return policy?",
+            "run": 2,
+            "response_time_seconds": 2.97,
+            "answer_received": true
+        },
+        {
+            "question": "What is the return policy?",
+            "run": 3,
+            "response_time_seconds": 3.14,
+            "answer_received": true
+        }
+    ]
+}
