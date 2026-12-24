@@ -7,6 +7,8 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from app.schemas import ChatRequest, ChatResponse
 from app.rag_service import get_rag_response
+from app.database import SessionLocal
+from app.models import ChatHistory
 
 
 logging.basicConfig(level=logging.INFO)
@@ -53,6 +55,16 @@ def chat(request: ChatRequest):
 
     try:
         answer = get_rag_response(request.message)
+
+        with SessionLocal() as db:
+            chat_record = ChatHistory(
+                conversation_id=conversation_id,
+                user_message=request.message,
+                assistant_response=answer
+            )
+
+            db.add(chat_record)
+            db.commit()
 
         return ChatResponse(
             answer=answer,
