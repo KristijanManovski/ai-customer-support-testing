@@ -1,4 +1,5 @@
 
+import logging
 from uuid import uuid4
 
 from fastapi import FastAPI, HTTPException
@@ -7,11 +8,17 @@ from fastapi.middleware.cors import CORSMiddleware
 from app.schemas import ChatRequest, ChatResponse
 from app.rag_service import get_rag_response
 
+
+logging.basicConfig(level=logging.INFO)
+logger = logging.getLogger(__name__)
+
+
 app = FastAPI(
     title="ShopEase AI Customer Support API",
     description="AI-powered customer support backend for ShopEase.",
     version="1.0.0"
 )
+
 
 app.add_middleware(
     CORSMiddleware,
@@ -54,7 +61,19 @@ def chat(request: ChatRequest):
         )
 
     except RuntimeError as error:
+        logger.error("AI service error: %s", error)
+
         raise HTTPException(
             status_code=503,
             detail=str(error)
         ) from error
+
+    except Exception:
+        logger.exception(
+            "Unexpected error while processing chat request."
+        )
+
+        raise HTTPException(
+            status_code=500,
+            detail="An internal server error occurred."
+        )

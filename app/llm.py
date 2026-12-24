@@ -25,14 +25,34 @@ def generate_response(prompt: str) -> str:
         response.raise_for_status()
 
         data = response.json()
-        return data["response"].strip()
+        answer = data["response"].strip()
 
-    except requests.exceptions.Timeout:
-        raise RuntimeError("The AI model took too long to respond.")
+        if not answer:
+            raise RuntimeError(
+                "The AI model returned an empty response."
+            )
 
-    except requests.exceptions.ConnectionError:
-        raise RuntimeError("Could not connect to Ollama. Make sure Ollama is running.")
+        return answer
 
-    except (requests.exceptions.RequestException, KeyError, ValueError) as error:
-        raise RuntimeError(f"AI generation failed: {error}") from error
+    except requests.exceptions.Timeout as error:
+        raise RuntimeError(
+            "The AI model took too long to respond."
+        ) from error
 
+    except requests.exceptions.ConnectionError as error:
+        raise RuntimeError(
+            "Could not connect to Ollama. Make sure Ollama is running."
+        ) from error
+
+    except RuntimeError:
+        raise
+
+    except (
+        requests.exceptions.RequestException,
+        KeyError,
+        ValueError,
+        AttributeError
+    ) as error:
+        raise RuntimeError(
+            f"AI generation failed: {error}"
+        ) from error

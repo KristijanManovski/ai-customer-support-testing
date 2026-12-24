@@ -100,3 +100,41 @@ def test_chat_endpoint_handles_ai_service_error(mock_rag):
     assert response.json()["detail"] == (
         "Could not connect to Ollama."
     )
+
+
+@patch("app.main.get_rag_response")
+def test_chat_endpoint_handles_unexpected_error(mock_rag):
+    mock_rag.side_effect = ValueError("Unexpected internal error")
+
+    response = client.post(
+        "/chat",
+        json={
+            "message": "Hello",
+            "conversation_id": "pytest-unexpected-error"
+        }
+    )
+
+    assert response.status_code == 500
+
+
+def test_chat_endpoint_rejects_message_over_2000_characters():
+    response = client.post(
+        "/chat",
+        json={
+            "message": "A" * 2001
+        }
+    )
+
+    assert response.status_code == 422
+
+
+def test_chat_endpoint_generates_conversation_id():
+    response = client.post(
+        "/chat",
+        json={
+            "message": "Hello"
+        }
+    )
+
+    assert response.status_code == 200
+    assert response.json()["conversation_id"]
