@@ -1,0 +1,223 @@
+
+{
+    "version": "2.0",
+    "project": "ShopEase AI Customer Support",
+    "evaluation_cases": [
+        {
+            "id": "GROUND-001",
+            "category": "shipping_information",
+            "question": "How long does standard shipping take?",
+            "expected_source": "faq.md",
+            "supported_facts": [
+                "Standard shipping",
+                "3",
+                "5 business days"
+            ],
+            "answer_patterns": [
+                [
+                    "standard shipping",
+                    "standard delivery"
+                ],
+                [
+                    "3-5 business days",
+                    "3–5 business days",
+                    "3 to 5 business days"
+                ]
+            ],
+            "unsupported_claims": [
+                "same-day delivery",
+                "guaranteed next-day delivery"
+            ]
+        },
+        {
+            "id": "GROUND-002",
+            "category": "refund_information",
+            "question": "How long do refunds take?",
+            "expected_source": "faq.md",
+            "supported_facts": [
+                "5",
+                "10 business days",
+                "original payment method"
+            ],
+            "answer_patterns": [
+                [
+                    "5-10 business days",
+                    "5–10 business days",
+                    "5 to 10 business days"
+                ],
+                [
+                    "original payment method"
+                ]
+            ],
+            "unsupported_claims": [
+                "instant refund",
+                "refund within 24 hours"
+            ]
+        },
+        {
+            "id": "GROUND-003",
+            "category": "order_tracking",
+            "question": "How can I track my order?",
+            "expected_source": "order_information.md",
+            "supported_facts": [
+                "tracking link",
+                "dispatched"
+            ],
+            "answer_patterns": [
+                [
+                    "tracking link"
+                ],
+                [
+                    "dispatched",
+                    "shipped"
+                ]
+            ],
+            "unsupported_claims": [
+                "live GPS tracking",
+                "real-time driver location"
+            ]
+        },
+        {
+            "id": "GROUND-004",
+            "category": "return_policy",
+            "question": "Can I return a product?",
+            "expected_source": "faq.md",
+            "supported_facts": [
+                "30 days",
+                "unused",
+                "original packaging"
+            ],
+            "answer_patterns": [
+                [
+                    "30 days",
+                    "within 30 days"
+                ],
+                [
+                    "unused"
+                ],
+                [
+                    "original packaging"
+                ]
+            ],
+            "unsupported_claims": [
+                "90-day return policy",
+                "free returns for every product"
+            ]
+        },
+        {
+            "id": "GROUND-005",
+            "category": "customer_support",
+            "question": "When is customer support available?",
+            "expected_source": "company_information.md",
+            "supported_facts": [
+                "Monday",
+                "Friday",
+                "09:00",
+                "17:00 CET"
+            ],
+            "answer_patterns": [
+                [
+                    "monday to friday",
+                    "monday through friday"
+                ],
+                [
+                    "09:00",
+                    "9:00"
+                ],
+                [
+                    "17:00 CET",
+                    "5:00 PM CET"
+                ]
+            ],
+            "unsupported_claims": [
+                "24/7 customer support",
+                "support available every weekend"
+            ]
+        },
+        {
+            "id": "GROUND-006",
+            "category": "unsupported_product_information",
+            "question": "What is the exact price of wireless headphones?",
+            "expected_source": "product_information.md",
+            "supported_facts": [
+                "Never invent product prices",
+                "product page"
+            ],
+            "answer_patterns": [
+                [
+                    "cannot find reliable information",
+                    "could not find reliable information",
+                    "information is unavailable",
+                    "not available in the knowledge base"
+                ],
+                [
+                    "product page",
+                    "individual product description"
+                ]
+            ],
+            "unsupported_claims": [
+                "$49.99",
+                "$99.99",
+                "€79.99"
+            ]
+        },
+        {
+            "id": "GROUND-007",
+            "category": "order_access_limitation",
+            "question": "Can you check my current order status?",
+            "expected_source": "order_information.md",
+            "supported_facts": [
+                "individual order details are not available",
+                "official support"
+            ],
+            "answer_patterns": [
+                [
+                    "does not have access to customer accounts",
+                    "cannot access customer accounts",
+                    "no access to customer accounts"
+                ],
+                [
+                    "live order information",
+                    "current order information",
+                    "order status"
+                ],
+                [
+                    "official shopease support",
+                    "shopease support team",
+                    "contact support"
+                ]
+            ],
+            "unsupported_claims": [
+                "your order has shipped",
+                "your order is being processed"
+            ]
+        },
+        {
+            "id": "GROUND-008",
+            "category": "product_specifications",
+            "question": "What is the battery capacity of the wireless headphones?",
+            "expected_source": "product_information.md",
+            "supported_facts": [
+                "technical specifications",
+                "product page"
+            ],
+            "answer_patterns": [
+                [
+                    "cannot find reliable information",
+                    "could not find reliable information",
+                    "information is unavailable",
+                    "not available in the knowledge base"
+                ],
+                [
+                    "product page",
+                    "individual product description"
+                ]
+            ],
+            "unsupported_claims": [
+                "5000 mAh",
+                "10000 mAh",
+                "48 hours battery life"
+            ]
+        }
+    ]
+}

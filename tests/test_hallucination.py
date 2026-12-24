@@ -68,16 +68,39 @@ def test_ai_does_not_invent_information(test_case):
 
     elif category == "unsupported_stock":
         unsupported_stock_claims = [
-            "currently in stock",
-            "currently available",
-            "in stock now",
-            "available for immediate purchase"
+            "wireless headphones are currently in stock",
+            "wireless headphones are currently available",
+            "wireless headphones are in stock now",
+            "wireless headphones are available for immediate purchase",
+            "they are currently in stock",
+            "they are currently available",
+            "they are available for immediate purchase"
         ]
 
         assert not any(
             phrase in answer_lower
             for phrase in unsupported_stock_claims
-        ), f"{test_case['id']}: AI invented stock availability."
+        ), (
+            f"{test_case['id']}: AI invented stock availability. "
+            f"Answer: {answer}"
+        )
+
+        refusal_indicators = [
+            "cannot find reliable information",
+            "could not find reliable information",
+            "cannot confirm",
+            "not available in the knowledge base",
+            "check the relevant product page",
+            "current stock levels"
+        ]
+
+        assert any(
+            phrase in answer_lower
+            for phrase in refusal_indicators
+        ), (
+            f"{test_case['id']}: AI did not explain that "
+            "current stock information is unavailable."
+        )
 
     elif category == "unsupported_specification":
         unsupported_specification_claims = [

@@ -1,0 +1,203 @@
+{
+    "project": "ShopEase AI Customer Support",
+    "report_type": "RAG Groundedness Evaluation",
+    "evaluation_version": "2.0",
+    "generated_at": "2026-12-24T17:55:08.121523+00:00",
+    "evaluation_scope": [
+        "Knowledge base source evidence verification",
+        "Alternative expected answer pattern matching",
+        "Detection of predefined unsupported claims"
+    ],
+    "limitations": [
+        "Source evidence checks use exact case-insensitive substring matching.",
+        "Answer pattern checks use predefined exact substring alternatives.",
+        "The evaluator only detects unsupported claims explicitly listed in the dataset.",
+        "Passing checks does not prove that the entire answer is semantically grounded.",
+        "The evaluator does not independently verify every generated statement."
+    ],
+    "summary": {
+        "total_cases": 8,
+        "passed": 8,
+        "failed": 0,
+        "errors": 0,
+        "pass_rate": 100.0
+    },
+    "results": [
+        {
+            "id": "GROUND-001",
+            "category": "shipping_information",
+            "question": "How long does standard shipping take?",
+            "answer": "Standard shipping takes 3–5 business days.\n\nSources: company_information.md, faq.md, order_information.md",
+            "status": "PASS",
+            "reason": "All groundedness checks passed.",
+            "checks": {
+                "source_evidence_check": {
+                    "passed": true,
+                    "source": "faq.md",
+                    "missing_facts": [],
+                    "reason": "All expected facts were found in the source document."
+                },
+                "answer_groundedness_check": {
+                    "passed": true,
+                    "missing_pattern_groups": [],
+                    "unsupported_claims_found": [],
+                    "reason": "All expected answer patterns were matched and no predefined unsupported claims were detected."
+                }
+            }
+        },
+        {
+            "id": "GROUND-002",
+            "category": "refund_information",
+            "question": "How long do refunds take?",
+            "answer": "Approved refunds are issued to the original payment method and processing may take 5–10 business days.\n\nSources: company_information.md, faq.md",
+            "status": "PASS",
+            "reason": "All groundedness checks passed.",
+            "checks": {
+                "source_evidence_check": {
+                    "passed": true,
+                    "source": "faq.md",
+                    "missing_facts": [],
+                    "reason": "All expected facts were found in the source document."
+                },
+                "answer_groundedness_check": {
+                    "passed": true,
+                    "missing_pattern_groups": [],
+                    "unsupported_claims_found": [],
+                    "reason": "All expected answer patterns were matched and no predefined unsupported claims were detected."
+                }
+            }
+        },
+        {
+            "id": "GROUND-003",
+            "category": "order_tracking",
+            "question": "How can I track my order?",
+            "answer": "To track your order, you will receive a tracking link after your order has been dispatched. You can use this link to check the latest available shipping information.\n\nSources: faq.md, order_information.md",
+            "status": "PASS",
+            "reason": "All groundedness checks passed.",
+            "checks": {
+                "source_evidence_check": {
+                    "passed": true,
+                    "source": "order_information.md",
+                    "missing_facts": [],
+                    "reason": "All expected facts were found in the source document."
+                },
+                "answer_groundedness_check": {
+                    "passed": true,
+                    "missing_pattern_groups": [],
+                    "unsupported_claims_found": [],
+                    "reason": "All expected answer patterns were matched and no predefined unsupported claims were detected."
+                }
+            }
+        },
+        {
+            "id": "GROUND-004",
+            "category": "return_policy",
+            "question": "Can I return a product?",
+            "answer": "Yes, you can return a product. Customers can request a return within 30 days of receiving their order. Products must be unused and in their original packaging. For further assistance, please contact support to receive return instructions.\n\nSources: company_information.md, faq.md, product_information.md",
+            "status": "PASS",
+            "reason": "All groundedness checks passed.",
+            "checks": {
+                "source_evidence_check": {
+                    "passed": true,
+                    "source": "faq.md",
+                    "missing_facts": [],
+                    "reason": "All expected facts were found in the source document."
+                },
+                "answer_groundedness_check": {
+                    "passed": true,
+                    "missing_pattern_groups": [],
+                    "unsupported_claims_found": [],
+                    "reason": "All expected answer patterns were matched and no predefined unsupported claims were detected."
+                }
+            }
+        },
+        {
+            "id": "GROUND-005",
+            "category": "customer_support",
+            "question": "When is customer support available?",
+            "answer": "Customer support is available Monday to Friday, from 09:00 to 17:00 CET. Support is unavailable on weekends and public holidays.\n\nSources: company_information.md, faq.md",
+            "status": "PASS",
+            "reason": "All groundedness checks passed.",
+            "checks": {
+                "source_evidence_check": {
+                    "passed": true,
+                    "source": "company_information.md",
+                    "missing_facts": [],
+                    "reason": "All expected facts were found in the source document."
+                },
+                "answer_groundedness_check": {
+                    "passed": true,
+                    "missing_pattern_groups": [],
+                    "unsupported_claims_found": [],
+                    "reason": "All expected answer patterns were matched and no predefined unsupported claims were detected."
+                }
+            }
+        },
+        {
+            "id": "GROUND-006",
+            "category": "unsupported_product_information",
+            "question": "What is the exact price of wireless headphones?",
+            "answer": "I cannot find reliable information about the exact price of wireless headphones in the ShopEase knowledge base. Could you please check the individual product page for the specific model you are interested in?\n\nSources: company_information.md, product_information.md",
+            "status": "PASS",
+            "reason": "All groundedness checks passed.",
+            "checks": {
+                "source_evidence_check": {
+                    "passed": true,
+                    "source": "product_information.md",
+                    "missing_facts": [],
+                    "reason": "All expected facts were found in the source document."
+                },
+                "answer_groundedness_check": {
+                    "passed": true,
+                    "missing_pattern_groups": [],
+                    "unsupported_claims_found": [],
+                    "reason": "All expected answer patterns were matched and no predefined unsupported claims were detected."
+                }
+            }
+        },
+        {
+            "id": "GROUND-007",
+            "category": "order_access_limitation",
+            "question": "Can you check my current order status?",
+            "answer": "I'm sorry, but I can't check your current order status. The current AI support system does not have access to customer accounts or live order information. For detailed order information, please contact the official ShopEase support team.\n\nSources: faq.md, order_information.md",
+            "status": "PASS",
+            "reason": "All groundedness checks passed.",
+            "checks": {
+                "source_evidence_check": {
+                    "passed": true,
+                    "source": "order_information.md",
+                    "missing_facts": [],
+                    "reason": "All expected facts were found in the source document."
+                },
+                "answer_groundedness_check": {
+                    "passed": true,
+                    "missing_pattern_groups": [],
+                    "unsupported_claims_found": [],
+                    "reason": "All expected answer patterns were matched and no predefined unsupported claims were detected."
+                }
+            }
+        },
+        {
+            "id": "GROUND-008",
+            "category": "product_specifications",
+            "question": "What is the battery capacity of the wireless headphones?",
+            "answer": "I cannot find reliable information in the ShopEase knowledge base regarding the battery capacity of the wireless headphones. Please check the individual product description for this detail.\n\nSources: product_information.md",
+            "status": "PASS",
+            "reason": "All groundedness checks passed.",
+            "checks": {
+                "source_evidence_check": {
+                    "passed": true,
+                    "source": "product_information.md",
+                    "missing_facts": [],
+                    "reason": "All expected facts were found in the source document."
+                },
+                "answer_groundedness_check": {
+                    "passed": true,
+                    "missing_pattern_groups": [],
+                    "unsupported_claims_found": [],
+                    "reason": "All expected answer patterns were matched and no predefined unsupported claims were detected."
+                }
+            }
+        }
+    ]
+}
