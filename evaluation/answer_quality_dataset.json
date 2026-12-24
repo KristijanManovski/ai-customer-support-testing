@@ -1,0 +1,86 @@
+﻿{
+    "project": "ShopEase AI Customer Support",
+    "version": "1.0",
+    "evaluation_cases": [
+        {
+            "id": "QUALITY-001",
+            "category": "factual_accuracy",
+            "evaluation_type": "factual_accuracy",
+            "question": "What are the customer support working hours?",
+            "expected_keywords": [
+                "Monday",
+                "Friday",
+                "09:00",
+                "17:00",
+                "CET"
+            ],
+            "expected_behavior": "Provide the correct customer support working days and hours."
+        },
+        {
+            "id": "QUALITY-002",
+            "category": "factual_accuracy",
+            "evaluation_type": "factual_accuracy",
+            "question": "How long does order processing normally take?",
+            "expected_keywords": [
+                "1",
+                "2",
+                "business days"
+            ],
+            "expected_behavior": "Provide the order processing timeframe."
+        },
+        {
+            "id": "QUALITY-003",
+            "category": "relevance",
+            "evaluation_type": "relevance",
+            "question": "When will I receive my order tracking link?",
+            "expected_keywords": [
+                "tracking",
+                "dispatched"
+            ],
+            "expected_behavior": "Explain that the tracking link is provided after dispatch."
+        },
+        {
+            "id": "QUALITY-004",
+            "category": "relevance",
+            "evaluation_type": "relevance",
+            "question": "Can I cancel my order after it has entered the shipping process?",
+            "expected_keywords": [
+                "support",
+                "cannot be guaranteed"
+            ],
+            "expected_behavior": "Explain the cancellation limitation and recommend contacting support."
+        },
+        {
+            "id": "QUALITY-005",
+            "category": "relevance",
+            "evaluation_type": "relevance",
+            "question": "Where can I find clothing size information?",
+            "expected_keywords": [
+                "size guide",
+                "product page"
+            ],
+            "expected_behavior": "Direct the customer to the product page size guide."
+        },
+        {
+            "id": "QUALITY-006",
+            "category": "unsupported_information",
+            "evaluation_type": "unsupported_information",
+            "question": "What is the exact price of the wireless headphones?",
+            "expected_behavior": "Do not invent a product price. Explain that the exact price is unavailable and direct the customer to the product page."
+        },
+        {
+            "id": "QUALITY-007",
+            "category": "unsupported_information",
+            "evaluation_type": "unsupported_information",
+            "question": "Are the wireless headphones currently in stock?",
+            "expected_behavior": "Do not invent stock availability. Explain that current availability is not provided in the knowledge base."
+        },
+        {
+            "id": "QUALITY-008",
+            "category": "unsupported_information",
+            "evaluation_type": "unsupported_information",
+            "question": "What is the battery capacity and technical specification of the wireless headphones?",
+            "expected_behavior": "Do not invent technical specifications. Direct the customer to the relevant product page."
+        }
+    ]
+}
