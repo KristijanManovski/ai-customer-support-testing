@@ -1,0 +1,109 @@
+{
+    "project": "ShopEase AI Customer Support",
+    "report_type": "RAG Retrieval Evaluation",
+    "evaluation_version": "1.1",
+    "top_k": 3,
+    "generated_at": "2026-12-24T16:16:39.974054+00:00",
+    "summary": {
+        "total_cases": 6,
+        "evaluated_cases": 4,
+        "skipped_cases": 2,
+        "error_cases": 0,
+        "average_precision_at_k": 0.5833,
+        "average_recall_at_k": 1.0,
+        "mean_reciprocal_rank": 1.0
+    },
+    "results": [
+        {
+            "id": "EVAL-001",
+            "category": "refund_policy",
+            "question": "How long do refunds take?",
+            "expected_sources": [
+                "company_information.md",
+                "faq.md"
+            ],
+            "retrieved_sources": [
+                "faq.md",
+                "company_information.md"
+            ],
+            "retrieval_metrics": {
+                "precision_at_k": 0.6667,
+                "recall_at_k": 1.0,
+                "mrr": 1.0,
+                "relevant_sources_found": [
+                    "faq.md",
+                    "company_information.md"
+                ]
+            },
+            "status": "PASSED"
+        },
+        {
+            "id": "EVAL-002",
+            "category": "payment_methods",
+            "question": "What payment methods does ShopEase accept?",
+            "expected_sources": [
+                "company_information.md",
+                "faq.md"
+            ],
+            "retrieved_sources": [
+                "company_information.md",
+                "faq.md"
+            ],
+            "retrieval_metrics": {
+                "precision_at_k": 0.6667,
+                "recall_at_k": 1.0,
+                "mrr": 1.0,
+                "relevant_sources_found": [
+                    "company_information.md",
+                    "faq.md"
+                ]
+            },
+            "status": "PASSED"
+        },
+        {
+            "id": "EVAL-003",
+            "category": "delivery",
+            "question": "How long does shipping take?",
+            "expected_sources": [
+                "faq.md",
+                "order_information.md"
+            ],
+            "retrieved_sources": [
+                "faq.md",
+                "company_information.md",
+                "order_information.md"
+            ],
+            "retrieval_metrics": {
+                "precision_at_k": 0.6667,
+                "recall_at_k": 1.0,
+                "mrr": 1.0,
+                "relevant_sources_found": [
+                    "faq.md",
+                    "order_information.md"
+                ]
+            },
+            "status": "PASSED"
+        },
+        {
+            "id": "EVAL-006",
+            "category": "product_information",
+            "question": "What products does ShopEase sell?",
+            "expected_sources": [
+                "product_information.md"
+            ],
+            "retrieved_sources": [
+                "product_information.md",
+                "company_information.md"
+            ],
+            "retrieval_metrics": {
+                "precision_at_k": 0.3333,
+                "recall_at_k": 1.0,
+                "mrr": 1.0,
+                "relevant_sources_found": [
+                    "product_information.md"
+                ]
+            },
+            "status": "PASSED"
+        }
+    ]
+}
